@@ -10,13 +10,14 @@
 * Click on `Save `and select destination path
 * After selecting destination path press enter again in command line
 
-###  UNA preparation
+# UNA preparation and export
+## Import
 * Build the network by command `unaAddNCurves`
 * Select objects from the layer and press enter
 * If everything was done correctly you will see lines connecting Origins with the street network
 * Add destinations using the same procedure
 
-### UNA export
+### Export values
 * Command `unaSaveAsWeight`
 * Select objects from the Origin layers
 * ( Results=Gravity  UseDefault=Off  DefaultValue=0  Override=On ): GravityLeisure600
